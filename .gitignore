@@ -1,0 +1,15 @@
+# device images / firmware - never commit these
+*.img
+*.img.xz
+*.zip
+*.7z
+*.rar
+*.apk
+*.mbn
+# build/work dirs
+pmbwork/
+*.log
+__pycache__/
+# local secrets (never commit real wifi creds)
+*.nmconnection
+!*.nmconnection.example

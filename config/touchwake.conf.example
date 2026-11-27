@@ -1,0 +1,2 @@
+# /etc/conf.d/touchwake  (openrc) - idle seconds before the backlight blanks
+TOUCHWAKE_TIMEOUT=300

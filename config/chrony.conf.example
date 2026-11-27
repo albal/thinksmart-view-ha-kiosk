@@ -1,0 +1,7 @@
+# /etc/chrony/chrony.conf - point at your LAN NTP server(s), or use pool.ntp.org
+server 192.168.0.123 iburst
+server 192.168.10.123 iburst
+# server pool.ntp.org iburst
+driftfile /var/lib/chrony/chrony.drift
+makestep 1.0 -1
+rtcsync

@@ -1,0 +1,10 @@
+#!/sbin/openrc-run
+name="touchwake"
+description="Idle backlight blank + touch-to-wake"
+command="/usr/bin/python3"
+command_args="/usr/local/bin/touchwake"
+command_background=true
+pidfile="/run/touchwake.pid"
+: ${TOUCHWAKE_TIMEOUT:=300}
+export TOUCHWAKE_TIMEOUT
+depend() { after modules; }

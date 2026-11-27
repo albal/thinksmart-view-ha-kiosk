@@ -1,0 +1,20 @@
+--- a/app/aboot/aboot.c	2026-11-27 16:58:23.094438801 +0000
++++ b/app/aboot/aboot.c	2026-11-27 16:58:23.100245226 +0000
+@@ -3637,7 +3637,7 @@
+ #if VERIFIED_BOOT || VERIFIED_BOOT_2
+ 	if (target_build_variant_user())
+ 	{
+-		if(!device.is_unlocked)
++		if(0 && !device.is_unlocked)
+ 		{
+ 			fastboot_fail("device is locked. Cannot erase");
+ 			return;
+@@ -4439,7 +4439,7 @@
+ 		 * common partition will not allow to be flashed
+ 		 * critical partition will allow to flash image.
+ 		 */
+-		if(!device.is_unlocked && !critical_flash_allowed(arg)) {
++		if(0 && !device.is_unlocked && !critical_flash_allowed(arg)) {
+ 			fastboot_fail("Partition flashing is not allowed");
+ 			return;
+ 		}

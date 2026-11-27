@@ -1,0 +1,22 @@
+# Install to /etc/NetworkManager/system-connections/<name>.nmconnection
+# chmod 600, owned root:root. Replace SSID and PSK.
+[connection]
+id=MyWiFi
+type=wifi
+autoconnect=true
+autoconnect-priority=100
+
+[wifi]
+mode=infrastructure
+ssid=YOUR_WIFI_SSID
+cloned-mac-address=permanent   # keep the hardware MAC (stable for DHCP reservations)
+
+[wifi-security]
+key-mgmt=wpa-psk
+psk=YOUR_WIFI_PASSWORD
+
+[ipv4]
+method=auto
+
+[ipv6]
+method=auto
